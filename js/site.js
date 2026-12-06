@@ -42,6 +42,8 @@ const DE = {
   tr5_t: "Qualitätssicherung und Queries", tr5_p: "Query-Abläufe zwischen Monitoring und Studienzentren mit dokumentierten Antworten und klaren Zuständigkeiten, damit jede Korrektur nachvollziehbar bleibt.",
   tr6_t: "Zwischen- und Schlussanalyse", tr6_p: "Statistischer Analyseplan, Zwischenanalysen mit vorab festgelegten Regeln und die Schlussanalyse in R oder Python, reproduzierbar ab dem Rohexport.",
   tr7_t: "Multizentrische Studien", tr7_p: "Data Access Groups pro Zentrum, Rollen und Rechte, Berichte pro Standort und nach Zentrum stratifizierte Randomisierung.",
+  tr8_t: "Unterstützung für IT und Administration", tr8_p: "Hilfe für Ihr IT-Team bei der Integration von REDCap in klinische Systeme und für Ihre REDCap-Administration bei Fragen zu Compliance, Einstellungen und Funktionen. Diese Fragen stellen sich in fast jedem Projekt, und die Erfahrung, sie zu beantworten, entsteht nur im täglichen Betrieb von REDCap.",
+  tr9_t: "REDCap-Schulungen", tr9_p: "Einzelunterricht, regelmässige Kurse für Einsteigende, Fortgeschrittene und Administrierende oder eine einmalige Instruktion für Ihr Team. Meist online, auf Wunsch auch vor Ort.",
   rg_title: "Register und Value-based Healthcare",
   rg_p1: "Ich habe Register und Qualitätsmanagementprojekte für Value-based Healthcare in mehreren medizinischen und chirurgischen Fachgebieten aufgebaut. Das erste war ein Frakturregister für die Traumatologie am Universitätsspital Basel. Es funktionierte, weil das Chirurgieteam einen Fall zwischen zwei Operationen erfassen konnte.",
   rg_p2: "Im Zentrum dieser Arbeit stehen die von Patientinnen und Patienten berichteten Ergebnisse. Sie zeigen, ob eine Behandlung verbessert, was für sie zählt, und machen Resultate über die Zeit vergleichbar.",
