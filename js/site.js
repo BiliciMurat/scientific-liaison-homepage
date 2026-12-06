@@ -195,7 +195,7 @@ const saurus = (function () {
       const P = from.map((p, i) => [p[0] + (to[i][0] - p[0]) * e, p[1] + (to[i][1] - p[1]) * e]);
       draw(P);
       if (k < 1) requestAnimationFrame(frame);
-      else { cur = to; moving = false; idx = next; stats(); if (playing) timer = setTimeout(() => go((idx + 1) % sets.length), 1200); }
+      else { cur = to; moving = false; idx = next; stats(); if (playing) timer = setTimeout(() => go((idx + 1) % sets.length), 850); }
     }
     requestAnimationFrame(frame);
   }
