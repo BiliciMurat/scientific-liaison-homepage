@@ -188,14 +188,14 @@ const saurus = (function () {
 
   function go(next) {
     const from = cur, to = match(cur, sets[next]);
-    const t0 = performance.now(), D = 560;
+    const t0 = performance.now(), D = 373;
     moving = true;
     function frame(t) {
       const k = Math.min(1, (t - t0) / D), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
       const P = from.map((p, i) => [p[0] + (to[i][0] - p[0]) * e, p[1] + (to[i][1] - p[1]) * e]);
       draw(P);
       if (k < 1) requestAnimationFrame(frame);
-      else { cur = to; moving = false; idx = next; stats(); if (playing) timer = setTimeout(() => go((idx + 1) % sets.length), 720); }
+      else { cur = to; moving = false; idx = next; stats(); if (playing) timer = setTimeout(() => go((idx + 1) % sets.length), 480); }
     }
     requestAnimationFrame(frame);
   }
@@ -214,10 +214,10 @@ const saurus = (function () {
   const fig = document.getElementById("saurus");
   if (playing && "IntersectionObserver" in window) {
     const io = new IntersectionObserver(es => {
-      if (es[0].isIntersecting) { io.disconnect(); timer = setTimeout(() => go(1), 600); }
+      if (es[0].isIntersecting) { io.disconnect(); timer = setTimeout(() => go(1), 400); }
     }, { threshold: .4 });
     io.observe(fig);
-  } else if (playing) timer = setTimeout(() => go(1), 600);
+  } else if (playing) timer = setTimeout(() => go(1), 400);
   return { label, stats };
 })();
 
