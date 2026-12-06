@@ -184,6 +184,8 @@ const saurus = (function () {
     document.getElementById("medy").textContent = fmt(s.medy, 1);
     document.getElementById("setNo").textContent = idx + 1;
   }
+  // pause on each shape: longer on phones, shorter on wide screens (layout breakpoint 820px)
+  const pause = () => window.matchMedia("(max-width: 820px)").matches ? 850 : 700;
   function label() { btn.textContent = playing ? UI[lang].pause : UI[lang].play; }
 
   function go(next) {
@@ -195,7 +197,7 @@ const saurus = (function () {
       const P = from.map((p, i) => [p[0] + (to[i][0] - p[0]) * e, p[1] + (to[i][1] - p[1]) * e]);
       draw(P);
       if (k < 1) requestAnimationFrame(frame);
-      else { cur = to; moving = false; idx = next; stats(); if (playing) timer = setTimeout(() => go((idx + 1) % sets.length), 700); }
+      else { cur = to; moving = false; idx = next; stats(); if (playing) timer = setTimeout(() => go((idx + 1) % sets.length), pause()); }
     }
     requestAnimationFrame(frame);
   }
