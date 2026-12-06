@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Murat Bilici · Clinical research and data science</title>
+<meta name="description" content="Surgeon and data scientist. Study design, REDCap databases, randomisation, monitoring and analysis for clinical trials and registries, single centre and multicentre. More than 300 research teams supported.">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="canonical" href="https://bilici.ch/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Murat Bilici · Clinical research and data science">
+<meta property="og:url" content="https://bilici.ch/">
+<meta property="og:image" content="https://bilici.ch/img/portrait-bilici-1200.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/charter/charter_regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="mark" href="#top"><b>Murat Bilici</b><span data-i18n="brand_sub">Clinical research and data science</span></a>
+    <nav aria-label="Main">
+      <a class="nl" href="#data" data-i18n="nav_data">Why data</a>
+      <a class="nl" href="#trials" data-i18n="nav_trials">Trials</a>
+      <a class="nl" href="#registries" data-i18n="nav_reg">Registries</a>
+      <a class="nl" href="#about" data-i18n="nav_about">About</a>
+      <button class="lang" id="langBtn" type="button" lang="de" aria-label="Deutsch">DE</button>
+      <a class="btn" href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="wrap hero">
+  <div>
+    <h1 data-i18n="h1">Clinical research that holds up in the analysis</h1>
+    <p class="lines">
+      <span>Murat Bilici</span>
+      <span data-i18n="role">Surgeon (FMH) and data scientist (MAS ZHAW)</span>
+      <span data-i18n="teams">More than 300 clinical research teams supported with REDCap</span>
+    </p>
+    <div class="btns">
+      <a class="btn" href="#contact" data-i18n="cta">Discuss a study</a>
+      <a class="btn line" href="#trials" data-i18n="cta2">What I do</a>
+    </div>
+  </div>
+  <figure>
+    <picture>
+      <source type="image/webp" srcset="img/portrait-bilici-640.webp 640w, img/portrait-bilici-1200.webp 1200w" sizes="(max-width:860px) 240px, 420px">
+      <img src="img/portrait-bilici-640.jpg" srcset="img/portrait-bilici-640.jpg 640w, img/portrait-bilici-1200.jpg 1200w" sizes="(max-width:860px) 240px, 420px" width="640" height="800" alt="Murat Bilici">
+    </picture>
+  </figure>
+</div>
+
+<section id="data" class="alt">
+  <div class="wrap">
+    <h2 data-i18n="ds_title">Same statistics, different data</h2>
+    <div class="prose big">
+      <p data-i18n="ds_p1">Thirteen datasets, one summary. All of them have the same mean, standard deviation and correlation to one decimal place. Yet one is a dinosaur, one a star, one a set of parallel lines.</p>
+      <p data-i18n="ds_p2">A table with mean, median and standard deviation hides exactly this. Before any test I look at the distribution: the raw data, outliers, clusters and missing values. That decides which analysis fits the data.</p>
+    </div>
+    <div class="saurus">
+      <figure>
+        <svg id="saurus" viewBox="-9 -2 121 111" role="img" aria-labelledby="saurusDesc">
+          <desc id="saurusDesc" data-i18n="ds_desc">Animated scatter plot that changes between thirteen shapes, among them a dinosaur, a star, a circle and parallel lines, while the summary statistics stay the same.</desc>
+          <rect class="frame" x="0" y="0" width="110" height="104"></rect>
+          <text class="tick" x="-1.5" y="103" text-anchor="end">0</text>
+          <text class="tick" x="-1.5" y="53" text-anchor="end">50</text>
+          <text class="tick" x="-1.5" y="3.5" text-anchor="end">100</text>
+          <text class="tick" x="0" y="107.5" text-anchor="middle">0</text>
+          <text class="tick" x="50" y="107.5" text-anchor="middle">50</text>
+          <text class="tick" x="100" y="107.5" text-anchor="middle">100</text>
+          <g id="pts"></g>
+        </svg>
+        <figcaption>
+          <span><span data-i18n="ds_set">Dataset</span> <span id="setNo">1</span>&nbsp;/&nbsp;13</span>
+          <button class="btn line" id="playBtn" type="button">Pause</button>
+        </figcaption>
+      </figure>
+      <div class="side">
+        <table class="stats">
+          <caption data-i18n="st_cap">Summary of the dataset shown</caption>
+          <tbody>
+            <tr class="same"><th data-i18n="st_mx">Mean x</th><td id="mx"></td></tr>
+            <tr class="same"><th data-i18n="st_my">Mean y</th><td id="my"></td></tr>
+            <tr class="same"><th data-i18n="st_sx">Standard deviation x</th><td id="sx"></td></tr>
+            <tr class="same"><th data-i18n="st_sy">Standard deviation y</th><td id="sy"></td></tr>
+            <tr class="same"><th data-i18n="st_r">Correlation</th><td id="r"></td></tr>
+            <tr class="moves"><th data-i18n="st_medx">Median x</th><td id="medx"></td></tr>
+            <tr class="moves"><th data-i18n="st_medy">Median y</th><td id="medy"></td></tr>
+          </tbody>
+        </table>
+        <p data-i18n="ds_side">Only the medians move. Still, no single number shows the shape.</p>
+        <p data-i18n="ds_credit">Data: Datasaurus Dozen by Justin Matejka and George Fitzmaurice (2017), after the Datasaurus by Alberto Cairo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="context">
+  <div class="wrap">
+    <h2 data-i18n="cx_title">Same number, different meaning</h2>
+    <p class="lead" data-i18n="cx_lead">Take one result and place it in three settings. What it means depends on where it comes from.</p>
+    <p class="result"><b data-i18n="cx_res_t">The result</b><span data-i18n="cx_res">The treated group scores 12&nbsp;points better on a function score after one year than the control group, 95% confidence interval 4 to 20&nbsp;points.</span></p>
+    <div class="tabs" role="tablist" aria-label="Setting">
+      <button class="btn" type="button" role="tab" id="tab-drug" aria-controls="p-drug" aria-selected="true" data-i18n="t_drug">Drug trial</button>
+      <button class="btn" type="button" role="tab" id="tab-surg" aria-controls="p-surg" aria-selected="false" data-i18n="t_surg">Surgical trial</button>
+      <button class="btn" type="button" role="tab" id="tab-retro" aria-controls="p-retro" aria-selected="false" data-i18n="t_retro">Retrospective analysis</button>
+    </div>
+    <dl class="facts" id="p-drug" role="tabpanel" aria-labelledby="tab-drug">
+      <dt data-i18n="f_alloc">Allocation and blinding</dt><dd data-i18n="d_alloc">Randomised and double blind against placebo. Patients, doctors and assessors do not know who receives what.</dd>
+      <dt data-i18n="f_risk">Main risks</dt><dd data-i18n="d_risk">Poor adherence, dropouts and side effects that reveal the allocation.</dd>
+      <dt data-i18n="f_read">How to read it</dt><dd data-i18n="d_read">Close to the effect of the drug itself, provided adherence was good and missing data were handled properly.</dd>
+    </dl>
+    <dl class="facts" id="p-surg" role="tabpanel" aria-labelledby="tab-surg" hidden>
+      <dt data-i18n="f_alloc">Allocation and blinding</dt><dd data-i18n="s_alloc">Randomised, but the surgeon always knows which operation was done. Blinding patients and assessors is often impossible, sham surgery is rare.</dd>
+      <dt data-i18n="f_risk">Main risks</dt><dd data-i18n="s_risk">Results depend on skill and learning curve and cluster by surgeon and centre. Patients cross over between arms.</dd>
+      <dt data-i18n="f_read">How to read it</dt><dd data-i18n="s_read">The effect of this operation in these hands. The analysis has to account for clustering, and transfer to other centres needs care.</dd>
+    </dl>
+    <dl class="facts" id="p-retro" role="tabpanel" aria-labelledby="tab-retro" hidden>
+      <dt data-i18n="f_alloc">Allocation and blinding</dt><dd data-i18n="r_alloc">No randomisation. Doctors chose the treatment for reasons that also affect the outcome, known as confounding by indication.</dd>
+      <dt data-i18n="f_risk">Main risks</dt><dd data-i18n="r_risk">Data collected for care, not for research: missing values, changing definitions and selection of who was followed up.</dd>
+      <dt data-i18n="f_read">How to read it</dt><dd data-i18n="r_read">An association, not proof of an effect. It needs adjustment for confounders and sensitivity analyses before any causal reading.</dd>
+    </dl>
+    <p class="note" data-i18n="cx_note">That is why design, sample size and database are planned for the setting from the start, not adapted afterwards.</p>
+  </div>
+</section>
+
+<section id="trials" class="alt">
+  <div class="wrap">
+    <h2 data-i18n="tr_title">Clinical trials with REDCap</h2>
+    <p class="lead" data-i18n="tr_lead">All common trial designs, single centre or multicentre, from the protocol to the final analysis. REDCap is a secure web platform for research data, widely used by universities and hospitals.</p>
+    <div class="part"><h3 data-i18n="tr1_t">Power and sample size</h3><p data-i18n="tr1_p">Sample size for the primary endpoint with realistic assumptions on effect, variance and dropouts, for superiority, non-inferiority and equivalence designs.</p></div>
+    <div class="part"><h3 data-i18n="tr2_t">Randomisation</h3><p data-i18n="tr2_p">Schemes with blocks of varying size and stratification by centre or risk factors, set up in the REDCap randomisation module with the allocation concealed from the study team.</p></div>
+    <div class="part"><h3 data-i18n="tr3_t">Database and case report forms</h3><p data-i18n="tr3_p">Forms built for the workflow on the ward and in the clinic: longitudinal visits, repeating instruments, patient questionnaires and validation at the point of entry.</p></div>
+    <div class="part"><h3 data-i18n="tr4_t">Monitoring</h3><p data-i18n="tr4_p">Data quality rules, completeness reports and the audit trail as the basis for risk-based monitoring. Problems surface during recruitment, not at the end.</p></div>
+    <div class="part"><h3 data-i18n="tr5_t">Quality assurance and queries</h3><p data-i18n="tr5_p">Query workflows between monitors and study sites with documented answers and clear responsibilities, so every correction is traceable.</p></div>
+    <div class="part"><h3 data-i18n="tr6_t">Interim and final analysis</h3><p data-i18n="tr6_p">Statistical analysis plan, interim analyses with predefined rules and the final analysis in R or Python, reproducible from the raw export.</p></div>
+    <div class="part"><h3 data-i18n="tr7_t">Multicentre studies</h3><p data-i18n="tr7_p">Data access groups per centre, roles and rights, reports per site and randomisation stratified by centre.</p></div>
+  </div>
+</section>
+
+<section id="registries">
+  <div class="wrap">
+    <h2 data-i18n="rg_title">Registries and value-based healthcare</h2>
+    <div class="prose">
+      <p data-i18n="rg_p1">I have built registries and quality management projects for value-based healthcare in several medical and surgical disciplines. The first was a fracture registry for traumatology at the University Hospital Basel. It worked because surgeons could document a case between two operations.</p>
+      <p data-i18n="rg_p2">Patient-reported outcomes are at the centre of this work. They show whether a treatment improves what matters to patients, and they make results comparable over time.</p>
+      <p data-i18n="rg_p3">The teams I have supported work in cardiology, endocrinology, internal medicine, nephrology, infectiology, dermatology, visceral surgery, orthopaedics and traumatology and many other fields. Each has its own patients, workflows and guidelines, and each needs its own database.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <h2 data-i18n="ab_title">About</h2>
+    <div class="about">
+      <div class="prose">
+        <p data-i18n="ab_p1">I am a specialist in orthopaedic surgery and traumatology and a data scientist. For eight years I ran REDCap at the University Hospital Basel as system administrator and lead data scientist, from 2023 as head of REDCap services in quality management and value-based healthcare. In that time I supported more than 300 clinical research teams.</p>
+        <p data-i18n="ab_p2">Since 2025 I advise research teams and hospitals independently. I also run an orthopaedic clinic in Binningen, <a href="https://mb-orthopaedie.ch">mb-orthopaedie.ch</a>.</p>
+      </div>
+      <ul class="cv">
+        <li data-i18n="cv1">Specialist in orthopaedic surgery and traumatology of the musculoskeletal system (FMH)</li>
+        <li data-i18n="cv2">Master of Advanced Studies in Data Science, ZHAW</li>
+        <li data-i18n="cv3">Head of REDCap Services and Data Scientist, Quality Management and Value-Based Healthcare, University Hospital Basel, 2023 to 2025</li>
+        <li data-i18n="cv4">REDCap system administrator and lead data scientist, University Hospital Basel, 2017 to 2025</li>
+        <li data-i18n="cv5">Steering board member, Data Governance Board, University Hospital Basel, 2022 to 2025</li>
+        <li data-i18n="cv6">Programming in R, Python and SQL</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2 data-i18n="ct_title">Contact</h2>
+    <div class="book">
+      <div>
+        <h3 data-i18n="ct1_t">Consultation</h3>
+        <p data-i18n="ct1_p">For a specific question or a first assessment of a study, whatever the specialty.</p>
+        <div class="btns"><a class="btn" href="mailto:murat@bilici-vbhc.ch?subject=Consultation" data-i18n="ct1_b">Request a consultation</a></div>
+      </div>
+      <div>
+        <h3 data-i18n="ct2_t">Cooperation</h3>
+        <p data-i18n="ct2_p">For ongoing support of a department or research group, on site or remote.</p>
+        <div class="btns"><a class="btn line" href="mailto:murat@bilici-vbhc.ch?subject=Cooperation" data-i18n="ct2_b">Request a proposal</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div class="who">
+        <p>Murat Bilici</p>
+        <p data-i18n="f_role">Clinical research and data science</p>
+        <p class="addr">Hauptstrasse&nbsp;49, 4102&nbsp;Binningen</p>
+      </div>
+      <div class="who">
+        <p><a href="mailto:murat@bilici-vbhc.ch">murat@bilici-vbhc.ch</a></p>
+        <p><a href="tel:+41786541625">+41 78 654 16 25</a></p>
+        <p data-i18n="f_lang">German, English</p>
+      </div>
+    </div>
+    <div class="base">
+      <span>© 2026 Murat Bilici</span>
+      <nav aria-label="Legal"><a href="impressum.html" data-i18n="ft_legal">Legal notice</a><a href="datenschutz.html" data-i18n="ft_privacy">Privacy</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="js/dozen.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
