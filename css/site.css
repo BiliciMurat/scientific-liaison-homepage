@@ -103,10 +103,12 @@ h3{font-weight:400;font-size:clamp(1.15rem,1.05rem + .4vw,1.4rem);line-height:1.
 .tabs .btn{min-height:40px;font-size:.85rem}
 .tabs .btn[aria-selected="false"]{background:none;color:var(--ink)}
 .tabs .btn[aria-selected="false"]:hover{background:var(--sand)}
+.facts-head{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);max-width:60rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-bottom:.5em}
+.facts-head span:first-child{padding-right:1.5em}
 .facts{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);max-width:60rem;border-top:1px solid var(--hair)}
 .facts dt,.facts dd{padding:.9em 0;border-bottom:1px solid var(--hair)}
 .facts dt{font-style:italic;color:var(--muted);padding-right:1.5em}
-@media(max-width:700px){.facts{grid-template-columns:1fr}.facts dt{border-bottom:0;padding-bottom:0}.facts dd{padding-top:.2em}}
+@media(max-width:700px){.facts-head{display:none}.facts{grid-template-columns:1fr}.facts dt{border-bottom:0;padding-bottom:0}.facts dd{padding-top:.2em}}
 
 /* trials: rows with a title column */
 .part{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(16px,4vw,56px);padding:1.3em 0;border-top:1px solid var(--hair)}
