@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Murat Bilici · Clinical research and data science</title>
-<meta name="description" content="Surgeon and data scientist. Study design, REDCap databases, randomisation, monitoring and analysis for clinical trials and registries, single centre and multicentre. Training for users and administrators. More than 300 research teams supported.">
+<meta name="description" content="Orthopaedic trauma surgeon and data scientist. Study design, REDCap databases, randomisation, monitoring and analysis for clinical trials and registries, single centre and multicentre. Training for users and administrators. More than 300 research teams supported.">
 <meta name="theme-color" content="#fbfaf7">
 <link rel="canonical" href="https://bilici.ch/">
 <meta property="og:type" content="website">
@@ -38,7 +38,7 @@
     <h1 data-i18n="h1">Clinical research that holds up in the analysis</h1>
     <p class="lines">
       <span>Murat Bilici</span>
-      <span data-i18n="role">Surgeon (FMH) and data scientist (MAS ZHAW)</span>
+      <span data-i18n="role">Orthopaedic Trauma Surgeon (FMH) and data scientist (MAS ZHAW)</span>
       <span data-i18n="teams">More than 300 clinical research teams supported with REDCap</span>
     </p>
     <div class="btns">
@@ -102,12 +102,13 @@
 <section id="context">
   <div class="wrap">
     <h2 data-i18n="cx_title">Same number, different meaning</h2>
-    <p class="lead" data-i18n="cx_lead">Take one result and place it in three settings. What it means depends on where it comes from.</p>
+    <p class="lead" data-i18n="cx_lead">Take one result and place it in four settings. What it means depends on where it comes from.</p>
     <p class="result"><b data-i18n="cx_res_t">The result</b><span data-i18n="cx_res">The treated group scores 12&nbsp;points better on a function score after one year than the control group, 95% confidence interval 4 to 20&nbsp;points.</span></p>
     <div class="tabs" role="tablist" aria-label="Setting">
-      <button class="btn" type="button" role="tab" id="tab-drug" aria-controls="p-drug" aria-selected="true" data-i18n="t_drug">Drug trial</button>
+      <button class="btn" type="button" role="tab" id="tab-drug" aria-controls="p-drug" aria-selected="true" data-i18n="t_drug">Medical trial</button>
       <button class="btn" type="button" role="tab" id="tab-surg" aria-controls="p-surg" aria-selected="false" data-i18n="t_surg">Surgical trial</button>
-      <button class="btn" type="button" role="tab" id="tab-retro" aria-controls="p-retro" aria-selected="false" data-i18n="t_retro">Retrospective analysis</button>
+      <button class="btn" type="button" role="tab" id="tab-pros" aria-controls="p-pros" aria-selected="false" data-i18n="t_pros">Prospective clinical trial</button>
+      <button class="btn" type="button" role="tab" id="tab-retro" aria-controls="p-retro" aria-selected="false" data-i18n="t_retro">Quality measurement / Retrospective analysis</button>
     </div>
     <dl class="facts" id="p-drug" role="tabpanel" aria-labelledby="tab-drug">
       <dt data-i18n="f_alloc">Allocation and blinding</dt><dd data-i18n="d_alloc">Randomised and double blind against placebo. Patients, doctors and assessors do not know who receives what.</dd>
@@ -118,6 +119,11 @@
       <dt data-i18n="f_alloc">Allocation and blinding</dt><dd data-i18n="s_alloc">Randomised, but the surgeon always knows which operation was done. Blinding patients and assessors is often impossible, sham surgery is rare.</dd>
       <dt data-i18n="f_risk">Main risks</dt><dd data-i18n="s_risk">Results depend on skill and learning curve and cluster by surgeon and centre. Patients cross over between arms.</dd>
       <dt data-i18n="f_read">How to read it</dt><dd data-i18n="s_read">The effect of this operation in these hands. The analysis has to account for clustering, and transfer to other centres needs care.</dd>
+    </dl>
+    <dl class="facts" id="p-pros" role="tabpanel" aria-labelledby="tab-pros" hidden>
+      <dt data-i18n="f_alloc">Allocation and blinding</dt><dd data-i18n="p_alloc">Patients are enrolled before treatment and followed by protocol, often without randomisation. Groups form by clinical decision, so they may differ from the start.</dd>
+      <dt data-i18n="f_risk">Main risks</dt><dd data-i18n="p_risk">Selection at enrolment, loss to follow-up and confounding that no protocol removes.</dd>
+      <dt data-i18n="f_read">How to read it</dt><dd data-i18n="p_read">Endpoints, definitions and follow-up are fixed in advance, so the data are more complete than in a retrospective analysis. Without randomisation it is still an association that needs adjustment for confounders.</dd>
     </dl>
     <dl class="facts" id="p-retro" role="tabpanel" aria-labelledby="tab-retro" hidden>
       <dt data-i18n="f_alloc">Allocation and blinding</dt><dd data-i18n="r_alloc">No randomisation. Doctors chose the treatment for reasons that also affect the outcome, known as confounding by indication.</dd>
@@ -138,7 +144,9 @@
     <div class="part"><h3 data-i18n="tr4_t">Monitoring</h3><p data-i18n="tr4_p">Data quality rules, completeness reports and the audit trail as the basis for risk-based monitoring. Problems surface during recruitment, not at the end.</p></div>
     <div class="part"><h3 data-i18n="tr5_t">Quality assurance and queries</h3><p data-i18n="tr5_p">Query workflows between monitors and study sites with documented answers and clear responsibilities, so every correction is traceable.</p></div>
     <div class="part"><h3 data-i18n="tr6_t">Interim and final analysis</h3><p data-i18n="tr6_p">Statistical analysis plan, interim analyses with predefined rules and the final analysis in R or Python, reproducible from the raw export.</p></div>
+    <div class="part"><h3 data-i18n="tr10_t">Survival analysis</h3><p data-i18n="tr10_p">Time-to-event endpoints such as survival, implant survival or recurrence: Kaplan-Meier estimates, Cox regression and competing risks, with censoring handled correctly.</p></div>
     <div class="part"><h3 data-i18n="tr7_t">Multicentre studies</h3><p data-i18n="tr7_p">Data access groups per centre, roles and rights, reports per site and randomisation stratified by centre.</p></div>
+    <div class="part"><h3 data-i18n="tr11_t">Design and implementation of registries</h3><p data-i18n="tr11_p">From the core data set and outcome definitions to the running database: documentation that fits into routine care, patient questionnaires, data quality checks and regular reports for the clinic.</p></div>
     <div class="part"><h3 data-i18n="tr8_t">Support for IT and administrators</h3><p data-i18n="tr8_p">Help for your IT team in integrating REDCap with clinical systems, and for your REDCap administrators with questions on compliance, settings and functions. These questions come up in almost every project, and the experience to answer them comes only from running REDCap in daily practice.</p></div>
     <div class="part"><h3 data-i18n="tr9_t">REDCap training</h3><p data-i18n="tr9_p">One-to-one teaching, regular courses for basic users, advanced users and administrators, or a single instruction session for your team. Mostly online, on site on request.</p></div>
   </div>
@@ -161,11 +169,12 @@
     <div class="about">
       <div class="prose">
         <p data-i18n="ab_p1">I am a specialist in orthopaedic surgery and traumatology and a data scientist. For eight years I ran REDCap at the University Hospital Basel as system administrator and lead data scientist, from 2023 as head of REDCap services in quality management and value-based healthcare. In that time I supported more than 300 clinical research teams.</p>
-        <p data-i18n="ab_p2">Since 2025 I advise research teams and hospitals independently. I also run an orthopaedic clinic in Binningen, <a href="https://mb-orthopaedie.ch">mb-orthopaedie.ch</a>.</p>
+        <p data-i18n="ab_p2">Since 2025 I advise research teams and hospitals independently. I am a member of the scientific team of the Department of Urology at the University Hospital Basel, and I run an orthopaedic clinic in Binningen, <a href="https://mb-orthopaedie.ch">mb-orthopaedie.ch</a>.</p>
       </div>
       <ul class="cv">
         <li data-i18n="cv1">Specialist in orthopaedic surgery and traumatology of the musculoskeletal system (FMH)</li>
         <li data-i18n="cv2">Master of Advanced Studies in Data Science, ZHAW</li>
+        <li data-i18n="cv7">Member of the scientific team, Department of Urology, University Hospital Basel</li>
         <li data-i18n="cv3">Head of REDCap Services and Data Scientist, Quality Management and Value-Based Healthcare, University Hospital Basel, 2023 to 2025</li>
         <li data-i18n="cv4">REDCap system administrator and lead data scientist, University Hospital Basel, 2017 to 2025</li>
         <li data-i18n="cv5">Steering board member, Data Governance Board, University Hospital Basel, 2022 to 2025</li>
@@ -217,6 +226,6 @@
 </footer>
 
 <script src="js/dozen.js"></script>
-<script src="js/site.js?v=7"></script>
+<script src="js/site.js?v=8"></script>
 </body>
 </html>
