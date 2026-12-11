@@ -22,7 +22,7 @@ const DE = {
   cx_res_t: "Das Resultat",
   cx_res: "Die behandelte Gruppe erreicht nach einem Jahr 12&nbsp;Punkte mehr in einem Funktionsscore als die Kontrollgruppe, 95%-Konfidenzintervall 4 bis 20&nbsp;Punkte.",
   t_drug: "Medizinische Studie", t_surg: "Chirurgische Studie", t_pros: "Prospektive klinische Studie", t_retro: "Qualitätsmessung/Retrospektive Analyse",
-  f_alloc: "Zuteilung und Verblindung", f_risk: "Hauptrisiken", f_read: "Wie man es liest",
+  f_alloc: "Design: Zuteilung und Verblindung", f_risk: "Risiken und Verzerrungen (Bias)", f_read: "Interpretation des Resultats",
   d_alloc: "Randomisiert und doppelblind gegen Placebo. Weder die Behandelten noch das Behandlungsteam noch die Auswertenden wissen, wer was erhält.",
   d_risk: "Schlechte Therapietreue, Studienabbrüche und Nebenwirkungen, die die Zuteilung verraten.",
   d_read: "Nahe am Effekt des Medikaments selbst, sofern die Therapietreue gut war und fehlende Daten richtig behandelt wurden.",
